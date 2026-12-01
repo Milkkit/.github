@@ -1,4 +1,4 @@
-![Milkkit Logo](https://github.com/Milkkit/.github/blob/main/profile/logo.png)
+![Milkkit Logo](https://github.com/Milkkit/rss/blob/main/profile/logo.png)
 
 # What's Milkkit?
 
